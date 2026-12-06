@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Реєстрація на курси веб-розробки</title>
+</head>
+<body bgcolor="#FFFDF5">
+<h2>Самостійне завдання 1. Форма з усіма елементами: реєстрація на курси веб-розробки</h2>
+
+<form action="MonastyrovLab07-ok.htm" method="get" target="_blank">
+<table cellpadding="6">
+<tr><td>Логін (TEXT):</td>
+    <td><input type="text" name="login" value="student305" size="25" maxlength="20"></td></tr>
+<tr><td>Пароль (PASSWORD):</td>
+    <td><input type="password" name="pass" size="25" maxlength="16"></td></tr>
+<tr><td>Рівень підготовки (RADIO):</td>
+    <td><input type="radio" name="level" value="1" checked>Початківець
+        <input type="radio" name="level" value="2">Середній
+        <input type="radio" name="level" value="3">Досвідчений</td></tr>
+<tr><td valign="top">Що хочете вивчати (CHECKBOX):</td>
+    <td><input type="checkbox" name="skill" value="html" checked> HTML<br>
+        <input type="checkbox" name="skill" value="css"> CSS<br>
+        <input type="checkbox" name="skill" value="js"> JavaScript<br>
+        <input type="checkbox" name="skill" value="php"> PHP</td></tr>
+<tr><td>Формат навчання (SELECT, один вибір):</td>
+    <td><select name="format" size="1">
+          <option value="online" selected>Онлайн</option>
+          <option value="offline">В аудиторії</option>
+          <option value="mixed">Змішаний</option>
+        </select></td></tr>
+<tr><td valign="top">Зручні дні (SELECT multiple):</td>
+    <td><select name="days" size="4" multiple>
+          <option value="1">Понеділок</option>
+          <option value="2" selected>Вівторок</option>
+          <option value="3">Середа</option>
+          <option value="4" selected>Четвер</option>
+          <option value="5">П'ятниця</option>
+          <option value="6">Субота</option>
+        </select></td></tr>
+<tr><td valign="top">Коментар (TEXTAREA):</td>
+    <td><textarea name="comment" cols="40" rows="4" wrap="virtual">Напишіть, чого очікуєте від курсу...</textarea></td></tr>
+<tr><td>Резюме (FILE):</td>
+    <td><input type="file" name="cv" size="40" accept=".pdf,.doc,.docx"></td></tr>
+<tr><td colspan="2" align="center">
+    <input type="submit" name="subm" value="Зареєструватися">
+    <input type="reset" value="Скасувати введення">
+    <input type="button" value="Показати сьогоднішнє число" onclick="alert(Date());">
+</td></tr>
+</table>
+</form>
+</body>
+</html>

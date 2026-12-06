@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <meta name="Description" content="Вертикальні рядки, що біжать: текст і рисунки">
+   <meta name="Keywords" content="marquee, direction up, direction down, alternate, slide">
+   <title>Вертикальні рядки, що біжать</title>
+</head>
+<BODY BACKGROUND="image/fon.jpg" TEXT="#FFFAFA">
+<H2 ALIGN="CENTER"><FONT FACE="Verdana" COLOR="#FFD23F">Вертикальні рядки, що біжать</FONT></H2>
+
+<TABLE ALIGN="CENTER" CELLSPACING="12">
+<TR>
+<!-- 1. Текст та рисунки коливаються -->
+<TD>
+<marquee direction="up" behavior="alternate" width="180" height="320" bgcolor="#FFD23F" scrollamount="3">
+  <P ALIGN="CENTER"><IMG SRC="image/sun.png" ALT="Сонце"><BR>
+  <FONT FACE="Georgia" SIZE="4" COLOR="#14213D"><B>Гарного<BR>дня!</B></FONT><BR>
+  <IMG SRC="image/star.png" ALT="Зірка"></P>
+</marquee>
+</TD>
+
+<!-- 2. Послідовність рисунків пробігає знизу догори та з'являється знову -->
+<TD>
+<marquee direction="up" behavior="scroll" width="120" height="320" bgcolor="#06D6A0" scrollamount="4">
+  <P ALIGN="CENTER">
+  <IMG SRC="image/book.png" ALT="Книга"><BR><BR>
+  <IMG SRC="image/globe.png" ALT="Глобус"><BR><BR>
+  <IMG SRC="image/heart.png" ALT="Серце"><BR><BR>
+  <IMG SRC="image/star.png" ALT="Зірка"></P>
+</marquee>
+</TD>
+
+<!-- 3. Послідовність рисунків пробігає згори донизу і зупиняється біля межі області -->
+<TD>
+<marquee direction="down" behavior="slide" width="120" height="320" bgcolor="#EF476F" scrollamount="3">
+  <P ALIGN="CENTER">
+  <IMG SRC="image/sun.png" ALT="Сонце"><BR>
+  <IMG SRC="image/globe.png" ALT="Глобус"><BR>
+  <IMG SRC="image/book.png" ALT="Книга"></P>
+</marquee>
+</TD>
+
+<!-- 4. Текст рухається вгору з малою затримкою -->
+<TD>
+<marquee direction="up" width="180" height="320" bgcolor="#118AB2" scrolldelay="30" scrollamount="2">
+  <FONT FACE="Verdana" SIZE="3" COLOR="#FFFFFF"><B>scrolldelay = 30</B><BR><BR>
+  Розклад на понеділок:<BR>1. Web-програмування<BR>2. Вища математика<BR>3. Комп'ютерні мережі</FONT>
+</marquee>
+</TD>
+
+<!-- 5. Текст рухається вниз з великою затримкою -->
+<TD>
+<marquee direction="down" width="180" height="320" bgcolor="#8338EC" scrolldelay="300" scrollamount="6" truespeed>
+  <FONT FACE="Courier New" SIZE="3" COLOR="#FFFFFF"><B>scrolldelay = 300</B><BR><BR>
+  <I>Рядок рухається<BR>повільно,<BR>ривками</I></FONT>
+</marquee>
+</TD>
+</TR>
+</TABLE>
+</BODY>
+</html>

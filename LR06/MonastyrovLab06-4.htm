@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Навігаційна карта сайту</title>
+</head>
+<body bgcolor="#FFFFFF" text="#14213D">
+<font face="Verdana">
+<h1 align="center">Навігація по моєму сайту</h1>
+<p align="center">Натисніть на геометричну фігуру, щоб перейти до відповідної сторінки.</p>
+
+<!-- Карта: коло, прямокутник, многокутник (трикутник) -->
+<map name="navmap">
+  <area shape="circle" coords="430,130,100" href="MonastyrovLab05-3.htm" title="Мої гіперпосилання" alt="Посилання">
+  <area shape="rect" coords="120,200,460,310" href="MonastyrovLab06-3.htm" title="Моя Батьківщина" alt="Моя Батьківщина">
+  <area shape="poly" coords="30,240,150,40,330,180,30,240" href="MonastyrovLab01-9.htm" title="Про мене (домашня сторінка)" alt="Про мене">
+  <area shape="default" nohref alt="">
+</map>
+
+<center>
+  <img src="image/shapes.png" width="600" height="340" border="1" usemap="#navmap" alt="Навігаційна карта">
+</center>
+</font>
+</body>
+</html>

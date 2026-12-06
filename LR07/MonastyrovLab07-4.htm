@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Замовлення товару</title>
+</head>
+<body bgcolor="#F5F7FA">
+<h2>Самостійне завдання 3. Форма замовлення товару</h2>
+
+<form action="MonastyrovLab07-ok.htm" method="get" target="_blank">
+<fieldset>
+  <legend><b>Дані покупця</b></legend>
+  <p>Номер банківського рахунку:
+     <input type="text" name="account" size="34" maxlength="34" placeholder="UA00 0000 0000 0000 0000 0000 0000 0"></p>
+  <p>Особистий номер користувача:
+     <input type="text" name="userid" size="12" maxlength="10"></p>
+</fieldset>
+
+<fieldset>
+  <legend><b>Товари</b> (утримуйте Ctrl, щоб вибрати декілька)</legend>
+  <select name="goods" size="6" multiple>
+    <option value="laptop">Ноутбук</option>
+    <option value="mouse">Комп'ютерна миша</option>
+    <option value="keyboard">Клавіатура</option>
+    <option value="monitor">Монітор 24"</option>
+    <option value="headset">Навушники з мікрофоном</option>
+    <option value="flash">USB-флешка 64 ГБ</option>
+  </select>
+</fieldset>
+
+<fieldset>
+  <legend><b>Вид оплати</b></legend>
+  <input type="radio" name="pay" value="cash" checked> Готівковий розрахунок<br>
+  <input type="radio" name="pay" value="card"> Безготівковий розрахунок
+</fieldset>
+
+<fieldset>
+  <legend><b>Додаткова інформація у відповіді</b></legend>
+  <input type="checkbox" name="info_balance" value="yes"> Дані про залишки на рахунку<br>
+  <input type="checkbox" name="info_payments" value="yes"> Список останніх виплат по рахунку
+</fieldset>
+
+<fieldset>
+  <legend><b>Коментар до замовлення</b></legend>
+  <textarea name="comment" cols="60" rows="4"></textarea>
+</fieldset>
+
+<p><input type="submit" value="Оформити замовлення">
+   <input type="reset" value="Очистити форму"></p>
+</form>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Сенсорне зображення з областями довільної форми</title>
+</head>
+<body bgcolor="#F0F7FF" text="#14213D">
+<font face="Verdana">
+<h1 align="center">Сенсорний пейзаж</h1>
+<p align="center">Наведіть курсор на сонце, гори, будинок, дерево або озеро.</p>
+
+<map name="landscape">
+  <area shape="circle" coords="425,65,35" href="#" title="Сонце світить яскраво" alt="Сонце">
+  <area shape="poly" coords="290,232,355,180,420,232,410,232,410,310,300,310,300,232" href="#" title="Будинок із червоним дахом" alt="Будинок">
+  <area shape="circle" coords="453,227,32" href="#" title="Старий дуб біля будинку" alt="Дерево">
+  <area shape="poly" coords="30,295,60,272,130,265,200,272,230,295,200,318,130,325,60,318" href="#" title="Гірське озеро з чистою водою" alt="Озеро">
+  <area shape="poly" coords="150,220,280,70,400,220" href="#" title="Висока гора зі сніговою вершиною" alt="Висока гора">
+  <area shape="poly" coords="0,220,110,90,220,220" href="#" title="Невисока гора, вкрита лісом" alt="Гора">
+  <area shape="rect" coords="0,220,500,350" href="#" title="Зелена галявина" alt="Галявина">
+  <area shape="rect" coords="0,0,500,220" href="#" title="Блакитне небо" alt="Небо">
+</map>
+
+<center>
+  <img src="image/landscape.png" width="500" height="350" border="1" usemap="#landscape" alt="Пейзаж">
+</center>
+</font>
+</body>
+</html>

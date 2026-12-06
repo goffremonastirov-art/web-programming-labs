@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <meta name="Description" content="Горизонтальні рядки, що біжать: різні режими руху">
+   <meta name="Keywords" content="marquee, behavior, direction, scrolldelay, HTML">
+   <title>Горизонтальні рядки, що біжать</title>
+</head>
+<BODY BACKGROUND="image/fon.jpg" TEXT="#FFFAFA">
+<H2 ALIGN="CENTER"><FONT FACE="Verdana" COLOR="#FFD23F">Новини групи 305-ТН</FONT></H2>
+
+<P ALIGN="CENTER">
+<!-- 1. Текст коливається з боку в бік -->
+<marquee width="90%" height="50" bgcolor="#FFD23F" behavior="alternate" scrollamount="8">
+  <FONT FACE="Georgia" SIZE="5" COLOR="#14213D"><B>Увага! Сесія починається 15 грудня</B></FONT>
+</marquee>
+<BR><BR>
+
+<!-- 2. Текст пробігає справа наліво та з'являється знову -->
+<marquee width="90%" height="50" bgcolor="#06D6A0" direction="left" behavior="scroll" scrollamount="6">
+  <FONT FACE="Verdana" SIZE="4" COLOR="#073B4C"><I>Консультація з Web-програмування &mdash; щочетверга о 14:00 в аудиторії 305</I></FONT>
+</marquee>
+<BR><BR>
+
+<!-- 3. Текст пробігає зліва направо та зупиняється -->
+<marquee width="90%" height="50" bgcolor="#EF476F" direction="right" behavior="slide" scrollamount="10">
+  <FONT FACE="Arial" SIZE="5" COLOR="#FFFFFF"><U>Лабораторну роботу №4 виконано!</U></FONT>
+</marquee>
+<BR><BR>
+
+<!-- 4. Рядок із малою затримкою між кроками (швидкий рух) -->
+<marquee width="90%" height="50" bgcolor="#118AB2" scrolldelay="40" scrollamount="4">
+  <FONT FACE="Tahoma" SIZE="4" COLOR="#FFFAFA"><B>scrolldelay = 40 мс: цей рядок рухається плавно і швидко</B></FONT>
+</marquee>
+<BR><BR>
+
+<!-- 5. Рядок із великою затримкою між кроками (рух ривками) -->
+<marquee width="90%" height="50" bgcolor="#8338EC" scrolldelay="400" scrollamount="4" truespeed>
+  <FONT FACE="Courier New" SIZE="4" COLOR="#FFFAFA"><B>scrolldelay = 400 мс: цей рядок рухається повільно, ривками</B></FONT>
+</marquee>
+</P>
+</BODY>
+</html>

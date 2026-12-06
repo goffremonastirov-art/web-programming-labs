@@ -1,0 +1,21 @@
+<html>
+<head>
+     <TITLE> Карта зі спливаючими заголовками </TITLE>
+     <meta charset="UTF-8">
+</head>
+<body>
+<h2 align="center">Карта зі спливаючими заголовками</h2>
+<!--Створюємо карту із спливаючими заголовками-->
+<map name="map2">
+    <area shape="rect" coords="0,0,300,50" href="#" title=" Блакитне небо " alt="Небо">
+    <area shape="poly" coords="120,180,210,180,150,150" href="#" title=" Човен " alt="Човен">
+    <area shape="poly" coords="0,20,50,20,30,140,0,120,0,20" href="#" title=" Скеля " alt="Скеля">
+    <area shape="circle" coords="50,235,25" href="#" title=" Камінь " alt="Камінь">
+</map>
+<center>
+ <!--Застосовуємо її до малюнку -->
+ <img src="image/vodopad.jpeg" width="300" height="260" border="1" usemap="#map2" alt="Водоспад">
+ <p><i>Наведіть курсор миші на небо, човен, скелю або камінь.</i></p>
+</center>
+</body>
+</html>
